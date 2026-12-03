@@ -29,9 +29,9 @@ We ask how much of a movement is determined by the body that makes it, treating 
 
 | File | SHA-256 |
 |---|---|
-| `Constructing_Robot_Movement_from_the_Body_Specification_preprint_rev14.pdf` | `482d23880a6070d4b13b30f3442cc050e2de77c2b07c112ffc6acc1b9a01cb36` |
-| `Constructing_Robot_Movement_from_the_Body_Specification_supplement_rev14.pdf` | `214f1040ddbbeb3a47bc181ceb85336e79df7f008f6fbd5f95a5231dbab4f87b` |
-| `latex-source.zip` | `45f7c0bc846d595e1c36835505729848dbce4020e70c8ad9371cd02651a91b11` |
+| `Constructing_Robot_Movement_from_the_Body_Specification_preprint_rev14.pdf` | `bc14b2f1d456a5eabfd4cba5d32ad43c7ee5a96d990ead2390680ab288ebe34a` |
+| `Constructing_Robot_Movement_from_the_Body_Specification_supplement_rev14.pdf` | `52bbd81c695889df307b078b29e75a29684d2283097bc9fdcba99ccbb7a784e3` |
+| `latex-source.zip` | `973b6bfe87612111f02bfb47e1fe4fea4476f2fba25880681a2c1b1f5c12b6e3` |
 
 
 **Local source revisions**

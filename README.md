@@ -8,7 +8,7 @@ The paper reports simulation studies in MuJoCo, with one comparison also in Drak
 
 - For a short executable demo on toy robot models, follow [USER_GUIDE.md](USER_GUIDE.md#run-the-movement-law-quickstart).
 - For the paper's source, evidence map, and replay limits, see [manuscript/REPRODUCTION.md](manuscript/REPRODUCTION.md).
-- To browse the project, library, and progression pages, open [docs/index.html](docs/index.html). Serve the static pages locally with `python3 -m http.server 8000 --directory docs`.
+- Browse the live [GRIS project site](https://rohit-ravi2.github.io/GRIS-Project-Repo/), its [movement library](https://rohit-ravi2.github.io/GRIS-Project-Repo/library/), and [progression](https://rohit-ravi2.github.io/GRIS-Project-Repo/progression/). The site source is in `docs/`; serve it locally with `python3 -m http.server 8000 --directory docs`.
 - For setup details, demos, tests, and paper builds, see [USER_GUIDE.md](USER_GUIDE.md).
 
 ## Repository map

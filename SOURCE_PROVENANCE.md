@@ -1,6 +1,6 @@
 # Source provenance and assembly scope
 
-This local candidate was assembled on 2026-12-03 from the active GRIS paper checkout and the standalone movement-law checkout. The source directories were left in place.
+This consolidated repository was assembled on 2026-12-03 from the active GRIS paper checkout and the standalone movement-law checkout. The source directories were left in place. The repository is public at https://github.com/rohit-ravi2/GRIS-Project-Repo; GitHub Pages publishes `docs/` at https://rohit-ravi2.github.io/GRIS-Project-Repo/.
 
 | Candidate path | Source | Source revision |
 |---|---|---|
