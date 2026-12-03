@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+models/menagerie/
+models/menagerie_pinned/
+MUJOCO_LOG.TXT
+*.mp4
+*.gif

@@ -1,0 +1,40 @@
+\section{Related work}\label{sec:related}
+
+\subsection{Whole-body movement and starting motions}
+
+Contact-invariant optimisation produces goal-directed whole-body motions for different morphologies by jointly
+optimising contact variables and movement \citep{mordatch2012cio}. Kim formulated whole-body sidearm and
+maximum-distance throwing as optimisation problems \citep{kim2011throwing}. In contrast to the tasks examined
+in those studies, we vary rated torques within a robot model and measure the resulting distribution of positive
+actuator work. The present comparison uses a single construction procedure across each rating intervention.
+
+Horizon and Crocoddyl provide trajectory-optimisation methods for robotic systems, including floating-base
+and multi-contact examples \citep{ruscelli2022horizon,mastalli2019crocoddyl}. OCS2 provides tools for optimal
+control of switched systems \citep{farshidian_ocs2}. Lembono et al.\ warm-start trajectory optimisation using
+a learned map from previously solved motions \citep{lembono2020memory}. Here we compare unseeded search with
+a procedure that tracks a reference built from a crouch selected using the body specification. The tracking
+procedure adds parameters and preparation work. Its effect is measured at matched nominal search budgets.
+
+\subsection{Simulated bodies and contact}
+
+The MuJoCo models used here come primarily from Menagerie \citep{todorov2012mujoco,zakka2022menagerie}.
+The body specification supplements the model with the actuator ratings used by the simulation, named
+kinematic chains and the support conditions for a task. MJCF defines model fields such as inertias, joint
+ranges and actuator force ranges \citep{mujoco_mjcf}. Acosta et al.\ compared simulated and measured impacts
+in experiments with a cube and a legged robot \citep{acosta2022impacts}. In this study we report simulator-specific
+validity checks and use Drake to replay selected push-offs \citep{tedrake2019drake}.
+
+The static-equilibrium screen tests candidate contacts with a linear friction approximation. The rectangular-contact
+wrench cone in Caron et al.\ gives a related test of feasible contact wrenches \citep{caron2015cwc}. For landing,
+the feedback controller uses a capture-point quantity, following the use of capture points for push recovery in
+Pratt et al.\ \citep{pratt2006capture}.
+
+\subsection{Biomechanical comparisons}
+
+Bobbert and van Soest changed muscle strength in a human jump simulation and compared the resulting jump heights
+\citep{bobbert1994strength}. The analogous intervention here changes rated torques in G1 and measures work
+by joint group. Faity et al.\ studied changes in arm and trunk use as joint torque reserve changes
+\citep{faity2021reserve}; this motivates the torque-reserve objective used in one jump comparison.
+Putnam described proximal-to-distal segment timing and intersegment interaction in striking and throwing
+\citep{putnam1993sequential}. Our throw analysis reports segment speeds and peak timing separately from
+actuator work. The human-motion ablations use retargeted LAFAN1 clips \citep{harvey2020lafan}.

@@ -1,0 +1,25 @@
+\section{Plant and measurement corrections}\label{app:claims}
+
+The original envelope supports comparisons between conditions run on that plant. Speeds measured with it are reported as simulation outcomes for those comparisons. The corrected envelope adds the brake and speed gate described in the article.
+
+\subsection{The actuator-envelope audit}\label{app:audit}
+
+The audit of 11 October 2026 found that with only torque limits and the
+driving envelope of Eq.~\eqref{paper-eq:envelope} enforced, joints had been carried past rated speed in the two fastest
+solutions then on record: in a 25.2\,m/s throw the wrist reached 2.72 times and the elbow 1.05 times rated speed, and
+in a 3.5\,m/s deep-crouch jump the waist reached 1.16, the elbow 1.13 and the knee 1.05 times. Both figures were
+retracted as not realisable by the declared actuators, and the brake of Eq.~\eqref{paper-eq:brake} with the 1.10 gate was
+added to subsequent rollouts with the corrected envelope.
+
+\subsection{Corrections to the plant and feasibility checks}\label{app:corr}
+
+Three corrections to the dynamic plant changed earlier numbers. (i) The first dynamic study used position servos and
+spawned the robot at the wrong height. On that model, the seed-mean difference between proximal-strong and
+distal-strong bodies was $-0.32$\,m/s and was not resolvable; on the corrected torque-driven model it was
+$+0.71$\,m/s. Earlier analyses on these plants showed a flat positive-work participation ratio across demand; the
+increasing trend reported in the article appears in the later faithful 1\,ms measurements. (ii) Some early measurements used a replay timestep different from
+the search timestep; here, ``faithful'' means measured at the 1\,ms step used to find the solution. (iii) The envelope
+audit above. The contact-point generator was also corrected after comparison with simulation: a tilted capsule could
+contribute both endpoints, and a heel point could be attached to a thigh geometry above it. Before correction, the
+overestimated capsule footprint inflated the G1 foot-support estimate by 40\,mm; the correction is described in
+Section~\ref{paper-sec:gate1}.

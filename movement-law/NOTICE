@@ -1,0 +1,6 @@
+The Python package source in this component is licensed under the MIT License; see LICENSE.
+Copyright (c) 2026 Rohit Ravi.
+
+The bundled toy robot model assets under src/movement_law/bodies/* are licensed under the Apache License, Version 2.0. The full license text is included at src/movement_law/bodies/LICENSE-APACHE-2.0 and is packaged with the body assets. Each body folder's LICENSE file identifies this asset license.
+
+Third-party robot models from MuJoCo Menagerie are not included in this component tree. They are fetched separately at the commit recorded in models/MENAGERIE_PIN. Each fetched model retains its upstream license; see THIRD_PARTY.md and models/LICENSES.md before redistribution.

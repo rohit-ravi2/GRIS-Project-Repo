@@ -1,0 +1,49 @@
+\section{Introduction and scientific questions}\label{sec:intro}
+
+When a humanoid must jump higher or throw faster, how does it redistribute work across its joints?
+In a robot simulation, actuator ratings can be varied while the movement is searched again under the same task.
+We use this approach to measure how task demand, actuator ratings and a computed starting motion affect the strategies the search finds.
+
+\subsection{Scientific questions}
+
+\begin{enumerate}
+\item[Q1.] \emph{What does a body's specification determine before any movement is searched?} Which quantities
+follow from the ratings and the model alone, under what assumptions is each a bound, and what does each leave open?
+(Section~\ref{sec:spec}.)
+\item[Q2.] \emph{Can that information be used to construct movement?} Given a physical goal and the body's
+limits, does a search produce coordinated whole-body movement, and do starting motions computed from the
+specification change what it finds? (Sections~\ref{sec:optim} and \ref{sec:prior}.)
+\item[Q3.] \emph{How do the body's capacities organise the movement?} How does the distribution of positive work across joints
+change with the demand placed on the body, and with the capacities when they are changed in the specification?
+(Sections~\ref{sec:pr}--\ref{sec:construct}.)
+\end{enumerate}
+
+\subsection{Approach and contributions}
+
+A body is described by a simulator model file and a short specification that adds what the model file does not
+carry: actuator ratings with their sources, kinematic chains, and the support mode. A movement is constructed from
+that description and a physical goal. The main searches use no learned policy. Human recordings enter separate seeding and tracking comparisons. The software is called
+Generalized Robotic Intelligence Software (GRIS).
+
+The primary contribution is the simulation comparison of how demand, rated capacities and the seeded search procedure change the resulting motion. The measurements describe the tested models and tasks. The study does not compare optimizer performance.
+
+\begin{enumerate}
+\item \emph{A body specification with provenance, and the mathematics derived from it}
+(Section~\ref{sec:spec}): the actuator envelope; a hierarchy of bounds on joint work with explicit assumptions,
+including a proof of the conditional bound for the linear envelope and its relation to the peak-power bound; the
+takeoff-energy bound, with its four uses (per-trajectory bound, conditional pose-pair bound, sampled frontier
+estimate, global ceiling) kept logically separate; a static-equilibrium certificate with a statement of what it
+certifies; and the joint loads induced by a contact.
+\item \emph{A construction method} (Section~\ref{sec:optim}) in which the objective is a physical effect, the
+constraints are the body's actuator envelope and contact limits, validity is decided by gates independent of the
+objective, and starting motions are computed from the derived quantities.
+\item \emph{Measurements of how capacity organises movement} (Section~\ref{sec:chains}), using demand sweeps, rating interventions and comparisons of seeded and unseeded search.
+\item \emph{Further constructed movements and an engineering record} (Section~\ref{sec:further} and the supplement): kicks and strikes from the same procedure, movements at published ratings, running, and the cross-body demonstrations of the implementation.
+\end{enumerate}
+
+\subsection{Scope}
+
+All results are from simulation in MuJoCo \citep{todorov2012mujoco}, the physics simulator developed and maintained
+by Google DeepMind, with selected jump push-offs replayed in Drake \citep{tedrake2019drake}; no hardware experiment was run.
+Use of these simulators and of publicly released robot models implies no endorsement by, or affiliation with, their
+developers or the robots' manufacturers. The main experiments use two humanoid models from one manufacturer and a small set of tasks. Section~\ref{sec:limits} describes the scope of the comparisons, and the supplement documents the plant corrections and result provenance.

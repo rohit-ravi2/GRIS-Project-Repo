@@ -1,0 +1,2145 @@
+{
+ "skill": "bjG1h30",
+ "tag": "after_bjG1h30",
+ "x": [
+  -0.8439852310945222,
+  -0.8392323444042268,
+  0.28883565062651984,
+  0.3252702895787174,
+  -0.6562878248847652,
+  0.9907585546417701,
+  -0.2651899812555561,
+  0.0046195086680761435,
+  -0.6809353403779492,
+  0.9673360134898549,
+  -0.3309827473737222,
+  -0.30961126061447075,
+  -0.04797480144572229,
+  -0.38723077330463523,
+  0.7958529730528087,
+  -0.38795827458480225,
+  -0.38067089032182655,
+  0.9966057979509025,
+  0.31537807368512005,
+  -0.993082037626132
+ ],
+ "summary": {
+  "s0": {
+   "nominal": false,
+   "P": 0,
+   "nP": 4,
+   "H": 0,
+   "nH": 7,
+   "ok": {
+    "nominal": false,
+    "P1_param_noise_s11": false,
+    "P2_param_noise_s12": false,
+    "P3_start_noise_2mrad_box+1cm": false,
+    "P4_mu0.8_box-1cm": false,
+    "Q1_param_noise_s41": false,
+    "Q2_param_noise_s42": false,
+    "Q3_start2mrad_s43_box-1cm": false,
+    "Q4_mu0.7": false,
+    "Q5_box+1.5cm": false,
+    "Q6_lag125": false,
+    "Q7_mu0.9_box+0.5cm_start1.5mrad_s44": false
+   },
+   "nominal_value": [
+    null,
+    null
+   ]
+  },
+  "s1": {
+   "nominal": false,
+   "P": 0,
+   "nP": 4,
+   "H": 0,
+   "nH": 7,
+   "ok": {
+    "nominal": false,
+    "P1_param_noise_s11": false,
+    "P2_param_noise_s12": false,
+    "P3_start_noise_2mrad_box+1cm": false,
+    "P4_mu0.8_box-1cm": false,
+    "Q1_param_noise_s41": false,
+    "Q2_param_noise_s42": false,
+    "Q3_start2mrad_s43_box-1cm": false,
+    "Q4_mu0.7": false,
+    "Q5_box+1.5cm": false,
+    "Q6_lag125": false,
+    "Q7_mu0.9_box+0.5cm_start1.5mrad_s44": false
+   },
+   "nominal_value": [
+    null,
+    null
+   ]
+  },
+  "s2": {
+   "nominal": false,
+   "P": 0,
+   "nP": 4,
+   "H": 0,
+   "nH": 7,
+   "ok": {
+    "nominal": false,
+    "P1_param_noise_s11": false,
+    "P2_param_noise_s12": false,
+    "P3_start_noise_2mrad_box+1cm": false,
+    "P4_mu0.8_box-1cm": false,
+    "Q1_param_noise_s41": false,
+    "Q2_param_noise_s42": false,
+    "Q3_start2mrad_s43_box-1cm": false,
+    "Q4_mu0.7": false,
+    "Q5_box+1.5cm": false,
+    "Q6_lag125": false,
+    "Q7_mu0.9_box+0.5cm_start1.5mrad_s44": false
+   },
+   "nominal_value": [
+    null,
+    null
+   ]
+  }
+ },
+ "runs": [
+  {
+   "name": "nominal",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 125.50943415616484,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4947614603626215,
+    "vz": 1.6066198275813934,
+    "z": 0.6972575181611412,
+    "x": 0.0962036761797091,
+    "Ly": 0.9448738379619986,
+    "pitch": 0.5734081883543826,
+    "wy": -4.9760087295620075
+   },
+   "heel_margin": 0.1218153786417859
+  },
+  {
+   "name": "nominal",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 124.05187352392912,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48459829029609996,
+    "vz": 1.5961374982501162,
+    "z": 0.6948432727340466,
+    "x": 0.09526180500532312,
+    "Ly": 1.0935300411077007,
+    "pitch": 0.5698352559936561,
+    "wy": -4.53653066864532
+   },
+   "heel_margin": 0.11287949125419125
+  },
+  {
+   "name": "P1_param_noise_s11",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 154.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4479278745380624,
+    "vz": 1.6380156584467112,
+    "z": 0.6896690430469142,
+    "x": 0.09177112830214713,
+    "Ly": 1.0324969887827444,
+    "pitch": 0.6191332551284187,
+    "wy": -2.670593944477189
+   },
+   "heel_margin": 0.049874820629588784
+  },
+  {
+   "name": "P1_param_noise_s11",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 154.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4497003967934712,
+    "vz": 1.620352449542166,
+    "z": 0.6917644939581471,
+    "x": 0.09284565176665097,
+    "Ly": 1.1528260570832396,
+    "pitch": 0.6067823581257399,
+    "wy": -2.963832669101955
+   },
+   "heel_margin": 0.05496761327153607
+  },
+  {
+   "name": "P2_param_noise_s12",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 148.11638884656637,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.5073650685763023,
+    "vz": 1.6430688907290696,
+    "z": 0.6894082409592049,
+    "x": 0.0959692085333841,
+    "Ly": 1.0006393431130496,
+    "pitch": 0.6075867793788329,
+    "wy": -1.8872428871951072
+   },
+   "heel_margin": -0.16084676413298765
+  },
+  {
+   "name": "P2_param_noise_s12",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 136.8981811763487,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.48767112940657265,
+    "vz": 1.6034730751963722,
+    "z": 0.6909954895840305,
+    "x": 0.09616436763700521,
+    "Ly": 1.3499986294838087,
+    "pitch": 0.599433966775107,
+    "wy": -2.5120494245220426
+   },
+   "heel_margin": -0.05293024759270029
+  },
+  {
+   "name": "P3_start_noise_2mrad_box+1cm",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4543245156725384,
+    "vz": 1.6608756153089723,
+    "z": 0.6881595753054092,
+    "x": 0.08529113104730518,
+    "Ly": 1.0637544513944832,
+    "pitch": 0.5842542667802922,
+    "wy": -0.8476913269976619
+   },
+   "heel_margin": -0.0829327963269165
+  },
+  {
+   "name": "P3_start_noise_2mrad_box+1cm",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 149.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.46131842657267447,
+    "vz": 1.6189974296625054,
+    "z": 0.6931456041975907,
+    "x": 0.08724270330333245,
+    "Ly": 1.0402718395696608,
+    "pitch": 0.5703016552116333,
+    "wy": -3.4906053132037873
+   },
+   "heel_margin": 0.06601323973199133
+  },
+  {
+   "name": "P4_mu0.8_box-1cm",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 159.450124922065,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.14862715878362304,
+    "vz": 1.6322515040982504,
+    "z": 0.6813338465605,
+    "x": 0.06026664046890194,
+    "Ly": 1.6246425196612462,
+    "pitch": 0.7167993112039419,
+    "wy": 0.75581000727175
+   },
+   "heel_margin": -0.20470974517619125
+  },
+  {
+   "name": "P4_mu0.8_box-1cm",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 160.68672370614237,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.14867109232885542,
+    "vz": 1.5898235024081275,
+    "z": 0.6861707176136758,
+    "x": 0.06089866458746574,
+    "Ly": 1.621926729009178,
+    "pitch": 0.7097965586577403,
+    "wy": -1.5574412835859153
+   },
+   "heel_margin": -0.19860280935593544
+  },
+  {
+   "name": "Q1_param_noise_s41",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 140.54186470874026,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.49753968516494085,
+    "vz": 1.583910861711758,
+    "z": 0.695995828687974,
+    "x": 0.09373971448205423,
+    "Ly": 0.5525102821297818,
+    "pitch": 0.5958143115940062,
+    "wy": -5.058975926928443
+   },
+   "heel_margin": -0.13640119097758882
+  },
+  {
+   "name": "Q1_param_noise_s41",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 141.91096207428242,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.5007364304032951,
+    "vz": 1.5933223564913979,
+    "z": 0.693684910442672,
+    "x": 0.0929552776523104,
+    "Ly": 0.5232137363199338,
+    "pitch": 0.5932302644301259,
+    "wy": -4.175927565755112
+   },
+   "heel_margin": -0.14899323614321155
+  },
+  {
+   "name": "Q2_param_noise_s42",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 120.72730350775663,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.47995246999278035,
+    "vz": 1.6254374930050879,
+    "z": 0.6937554653294761,
+    "x": 0.09159310077401892,
+    "Ly": 0.8248330041267884,
+    "pitch": 0.5890455538918214,
+    "wy": -4.342322378132687
+   },
+   "heel_margin": 0.13394557387224124
+  },
+  {
+   "name": "Q2_param_noise_s42",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 125.06059113003657,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.46762346186546205,
+    "vz": 1.5917614740978903,
+    "z": 0.6954962838246127,
+    "x": 0.09232254490492528,
+    "Ly": 1.1741994396199367,
+    "pitch": 0.5761851128915393,
+    "wy": -4.682667249170737
+   },
+   "heel_margin": 0.14620652449707225
+  },
+  {
+   "name": "Q3_start2mrad_s43_box-1cm",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 159.75065453741206,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.19788584221965055,
+    "vz": 1.6214306666113683,
+    "z": 0.6848827223918011,
+    "x": 0.06356476510928442,
+    "Ly": 1.3806639933664995,
+    "pitch": 0.6913084073567259,
+    "wy": -0.9055788025362183
+   },
+   "heel_margin": -0.18366924066101817
+  },
+  {
+   "name": "Q3_start2mrad_s43_box-1cm",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 160.0205862419216,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.2287380118226846,
+    "vz": 1.6000437469534483,
+    "z": 0.6876411124183726,
+    "x": 0.06584631147996302,
+    "Ly": 1.3830336237559557,
+    "pitch": 0.6721203384958706,
+    "wy": -1.1633777224233446
+   },
+   "heel_margin": -0.17478353062714042
+  },
+  {
+   "name": "Q4_mu0.7",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 127.80912479006642,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.45527895616104846,
+    "vz": 1.6340989989791708,
+    "z": 0.6938068870886459,
+    "x": 0.0942323329057832,
+    "Ly": 1.456201480837401,
+    "pitch": 0.5815335122348596,
+    "wy": -4.030204874820242
+   },
+   "heel_margin": 0.07989597681808411
+  },
+  {
+   "name": "Q4_mu0.7",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 137.05615871556626,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "feet_past_edge",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.45684155135956694,
+    "vz": 1.6351688075772468,
+    "z": 0.6903022879896493,
+    "x": 0.09401103933284945,
+    "Ly": 1.6710073145898137,
+    "pitch": 0.5709326592584565,
+    "wy": -1.7697106526132125
+   },
+   "heel_margin": -0.05417046003993228
+  },
+  {
+   "name": "Q5_box+1.5cm",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 124.53506146748208,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4947614603626215,
+    "vz": 1.6066198275813934,
+    "z": 0.6972575181611412,
+    "x": 0.0962036761797091,
+    "Ly": 0.9448738379619986,
+    "pitch": 0.5734081883543826,
+    "wy": -4.9760087295620075
+   },
+   "heel_margin": 0.14235580405835047
+  },
+  {
+   "name": "Q5_box+1.5cm",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 124.26653311340205,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48459829029609996,
+    "vz": 1.5961374982501162,
+    "z": 0.6948432727340466,
+    "x": 0.09526180500532312,
+    "Ly": 1.0935300411077007,
+    "pitch": 0.5698352559936561,
+    "wy": -4.53653066864532
+   },
+   "heel_margin": 0.14079968294378253
+  },
+  {
+   "name": "Q6_lag125",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 150.35695411434904,
+   "valid": false,
+   "failed": [
+    "no_front_face",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4941942767758703,
+    "vz": 1.63442430784974,
+    "z": 0.6874331110513102,
+    "x": 0.09137684053248574,
+    "Ly": 0.663727986182733,
+    "pitch": 0.5782608330279246,
+    "wy": -2.0051797284193786
+   },
+   "heel_margin": -0.2053329359622152
+  },
+  {
+   "name": "Q6_lag125",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 145.0457644743672,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.47549980795971203,
+    "vz": 1.61199681211953,
+    "z": 0.6888023198154132,
+    "x": 0.09111216448689624,
+    "Ly": 0.972250538891438,
+    "pitch": 0.5715611329030176,
+    "wy": -1.8924508537528535
+   },
+   "heel_margin": -0.18149446477674708
+  },
+  {
+   "name": "Q7_mu0.9_box+0.5cm_start1.5mrad_s44",
+   "dt": 0.001,
+   "seed": 0,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.45504447408702564,
+    "vz": 1.6624308223149642,
+    "z": 0.6872776972378882,
+    "x": 0.08898512315090878,
+    "Ly": 1.256833708010996,
+    "pitch": 0.5899873617694,
+    "wy": -0.8293123725982392
+   },
+   "heel_margin": -0.07603778742906825
+  },
+  {
+   "name": "Q7_mu0.9_box+0.5cm_start1.5mrad_s44",
+   "dt": 0.0005,
+   "seed": 0,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4549974051943378,
+    "vz": 1.6388142970466912,
+    "z": 0.6888198152949204,
+    "x": 0.088817208752479,
+    "Ly": 1.2887137106543651,
+    "pitch": 0.5711262517663258,
+    "wy": -0.8273769608507902
+   },
+   "heel_margin": -0.07934243359667936
+  },
+  {
+   "name": "nominal",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 147.6085150563735,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48619466315289084,
+    "vz": 1.6443673839801471,
+    "z": 0.6905098661228344,
+    "x": 0.09371267945558966,
+    "Ly": 0.9964428225863922,
+    "pitch": 0.5849455757032406,
+    "wy": -2.506733375149472
+   },
+   "heel_margin": -0.15620784610060123
+  },
+  {
+   "name": "nominal",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 121.25384307473573,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48520839002188804,
+    "vz": 1.617493604493987,
+    "z": 0.6927451765062657,
+    "x": 0.09461833551579239,
+    "Ly": 1.1139572318223083,
+    "pitch": 0.5735121350199707,
+    "wy": -3.282664274780745
+   },
+   "heel_margin": 0.0836851410847477
+  },
+  {
+   "name": "P1_param_noise_s11",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 155.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4519354171929209,
+    "vz": 1.64440764256554,
+    "z": 0.6899558236684842,
+    "x": 0.09175525763950053,
+    "Ly": 0.9517781801700294,
+    "pitch": 0.6220431840831648,
+    "wy": -2.752384367724048
+   },
+   "heel_margin": -0.04241881462490968
+  },
+  {
+   "name": "P1_param_noise_s11",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 126.863301114529,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.45297221279359196,
+    "vz": 1.6113060755950197,
+    "z": 0.6945492683036719,
+    "x": 0.09362595549284979,
+    "Ly": 1.1020499005355324,
+    "pitch": 0.6077928691454098,
+    "wy": -4.329001075800134
+   },
+   "heel_margin": 0.11600732117709453
+  },
+  {
+   "name": "P2_param_noise_s12",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 128.3476370418466,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.4943669236872902,
+    "vz": 1.6184053092258055,
+    "z": 0.6926072349155642,
+    "x": 0.0962734694691057,
+    "Ly": 1.1083118403971417,
+    "pitch": 0.6110089286026147,
+    "wy": -3.8896843284039835
+   },
+   "heel_margin": 0.05413486562428213
+  },
+  {
+   "name": "P2_param_noise_s12",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 128.7286620802126,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.49021763772521665,
+    "vz": 1.6301952173014542,
+    "z": 0.686833085992316,
+    "x": 0.09498269293647164,
+    "Ly": 1.296322743680268,
+    "pitch": 0.6048092812807564,
+    "wy": -0.06949437102784711
+   },
+   "heel_margin": 0.021160054345902485
+  },
+  {
+   "name": "P3_start_noise_2mrad_box+1cm",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 135.55305662105908,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.46739926919122765,
+    "vz": 1.6323017817785932,
+    "z": 0.6948160424163209,
+    "x": 0.08769889027786497,
+    "Ly": 0.8537257340342926,
+    "pitch": 0.5766321591682867,
+    "wy": -4.3540195645997795
+   },
+   "heel_margin": 0.023846323262073504
+  },
+  {
+   "name": "P3_start_noise_2mrad_box+1cm",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4641947515147746,
+    "vz": 1.6271808369492582,
+    "z": 0.691442729110742,
+    "x": 0.08695265996507098,
+    "Ly": 1.007112547040351,
+    "pitch": 0.5718623590124465,
+    "wy": -2.671162278476836
+   },
+   "heel_margin": -0.049357717444128896
+  },
+  {
+   "name": "P4_mu0.8_box-1cm",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 158.81206583591904,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.16984781930285367,
+    "vz": 1.6052572348464744,
+    "z": 0.6878369562236474,
+    "x": 0.06134668730943028,
+    "Ly": 1.2489614202130974,
+    "pitch": 0.7116692570789032,
+    "wy": -3.956023946235399
+   },
+   "heel_margin": -0.18352235191876928
+  },
+  {
+   "name": "P4_mu0.8_box-1cm",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 160.42564816649463,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.14917407777810524,
+    "vz": 1.5714030049758114,
+    "z": 0.6894048653592155,
+    "x": 0.06122958064837955,
+    "Ly": 1.6247463908185225,
+    "pitch": 0.7088516076042769,
+    "wy": -3.6409603870915084
+   },
+   "heel_margin": -0.1964671867241657
+  },
+  {
+   "name": "Q1_param_noise_s41",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 146.87372245097973,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.50975202158674,
+    "vz": 1.5788193807724158,
+    "z": 0.6961031655198429,
+    "x": 0.09417240782662599,
+    "Ly": 0.3553975557567425,
+    "pitch": 0.592803162503945,
+    "wy": -5.127931255231308
+   },
+   "heel_margin": -0.15562675746476945
+  },
+  {
+   "name": "Q1_param_noise_s41",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 124.73325469553879,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.49543008451815335,
+    "vz": 1.5870312839120466,
+    "z": 0.6934702349871996,
+    "x": 0.09293701458880659,
+    "Ly": 0.6529339452003424,
+    "pitch": 0.58954230492431,
+    "wy": -4.128800817477699
+   },
+   "heel_margin": 0.11978331471620493
+  },
+  {
+   "name": "Q2_param_noise_s42",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 121.34229755721468,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.47259249643990675,
+    "vz": 1.608644222580091,
+    "z": 0.6952797343275108,
+    "x": 0.09271469334054976,
+    "Ly": 1.205455386200764,
+    "pitch": 0.5828338718264681,
+    "wy": -4.7098685484813885
+   },
+   "heel_margin": 0.0575945172546409
+  },
+  {
+   "name": "Q2_param_noise_s42",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 124.6466192499531,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4706834733403102,
+    "vz": 1.6336688092693878,
+    "z": 0.688984788870303,
+    "x": 0.0904493820971132,
+    "Ly": 1.0958871884188413,
+    "pitch": 0.5837253773698984,
+    "wy": -1.1408987187458848
+   },
+   "heel_margin": 0.16307935177952523
+  },
+  {
+   "name": "Q3_start2mrad_s43_box-1cm",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 160.07170531130126,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.20557828028281222,
+    "vz": 1.6125452462432082,
+    "z": 0.6866010954937335,
+    "x": 0.06412272596655536,
+    "Ly": 1.309042021808099,
+    "pitch": 0.689293920508599,
+    "wy": -1.9773536135047851
+   },
+   "heel_margin": -0.18010776108502452
+  },
+  {
+   "name": "Q3_start2mrad_s43_box-1cm",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 160.17756587669967,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.2280171012398919,
+    "vz": 1.6078550343601206,
+    "z": 0.6859741995243359,
+    "x": 0.0653427321793948,
+    "Ly": 1.3054802914649875,
+    "pitch": 0.6737942093033535,
+    "wy": -0.42338995212232233
+   },
+   "heel_margin": -0.17431193888175675
+  },
+  {
+   "name": "Q4_mu0.7",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 126.28403360264254,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4529675983027942,
+    "vz": 1.642843028258514,
+    "z": 0.6923252882953906,
+    "x": 0.09389311847788759,
+    "Ly": 1.5616214832372353,
+    "pitch": 0.5831874897036388,
+    "wy": -3.6319991413177766
+   },
+   "heel_margin": 0.029345460786605965
+  },
+  {
+   "name": "Q4_mu0.7",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 128.56291467627457,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.454467400811185,
+    "vz": 1.601652596495491,
+    "z": 0.6952098630902693,
+    "x": 0.09555025616741904,
+    "Ly": 1.7811043701808067,
+    "pitch": 0.564466118804542,
+    "wy": -4.245398605827074
+   },
+   "heel_margin": 0.025724744625523793
+  },
+  {
+   "name": "Q5_box+1.5cm",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 152.2747659857431,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.48619466315289084,
+    "vz": 1.6443673839801471,
+    "z": 0.6905098661228344,
+    "x": 0.09371267945558966,
+    "Ly": 0.9964428225863922,
+    "pitch": 0.5849455757032406,
+    "wy": -2.506733375149472
+   },
+   "heel_margin": -0.07170860446291957
+  },
+  {
+   "name": "Q5_box+1.5cm",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48520839002188804,
+    "vz": 1.617493604493987,
+    "z": 0.6927451765062657,
+    "x": 0.09461833551579239,
+    "Ly": 1.1139572318223083,
+    "pitch": 0.5735121350199707,
+    "wy": -3.282664274780745
+   },
+   "heel_margin": -0.07426582401282106
+  },
+  {
+   "name": "Q6_lag125",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 144.71087304047683,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4701730285717041,
+    "vz": 1.6589482048706428,
+    "z": 0.6810617995373952,
+    "x": 0.08911629024701839,
+    "Ly": 1.1404659842895646,
+    "pitch": 0.5888273792296759,
+    "wy": 1.2266777311570158
+   },
+   "heel_margin": -0.1795723355062774
+  },
+  {
+   "name": "Q6_lag125",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 145.0463049451282,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.47549979556052707,
+    "vz": 1.6119968140815057,
+    "z": 0.6888023199554125,
+    "x": 0.09111216052793471,
+    "Ly": 0.9722505192854631,
+    "pitch": 0.571561132166256,
+    "wy": -1.8924508592943496
+   },
+   "heel_margin": -0.18149964179253147
+  },
+  {
+   "name": "Q7_mu0.9_box+0.5cm_start1.5mrad_s44",
+   "dt": 0.001,
+   "seed": 1,
+   "score": 121.95067574398045,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.463584108862645,
+    "vz": 1.6238963460719393,
+    "z": 0.6943280331028421,
+    "x": 0.09131284134492496,
+    "Ly": 1.2153476983997569,
+    "pitch": 0.5729527603169703,
+    "wy": -4.375012590427304
+   },
+   "heel_margin": 0.12038980028601595
+  },
+  {
+   "name": "Q7_mu0.9_box+0.5cm_start1.5mrad_s44",
+   "dt": 0.0005,
+   "seed": 1,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.45705560947862417,
+    "vz": 1.6253272569921893,
+    "z": 0.6912279772213177,
+    "x": 0.08954259500653843,
+    "Ly": 1.2564190351179507,
+    "pitch": 0.5673637756080934,
+    "wy": -2.2968834073577655
+   },
+   "heel_margin": -0.06476524743555878
+  },
+  {
+   "name": "nominal",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 124.6849994382594,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.5050242509312334,
+    "vz": 1.6310292998330262,
+    "z": 0.6939615157982154,
+    "x": 0.09539620170978248,
+    "Ly": 0.7523365511066424,
+    "pitch": 0.5770129826872421,
+    "wy": -4.380864141271862
+   },
+   "heel_margin": 0.12062534336480843
+  },
+  {
+   "name": "nominal",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 124.22206959116676,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48700666669834625,
+    "vz": 1.6076001313895245,
+    "z": 0.6943205091727772,
+    "x": 0.0950986897317551,
+    "Ly": 1.0662815356055748,
+    "pitch": 0.5720807805422558,
+    "wy": -4.163608614916224
+   },
+   "heel_margin": 0.08516447176045003
+  },
+  {
+   "name": "P1_param_noise_s11",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 157.4808896205656,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.44703209939349475,
+    "vz": 1.6384610423669017,
+    "z": 0.6899215992813803,
+    "x": 0.09188441456424878,
+    "Ly": 1.103480146543679,
+    "pitch": 0.6232549230755065,
+    "wy": -2.6346175273988117
+   },
+   "heel_margin": -0.08423607248170131
+  },
+  {
+   "name": "P1_param_noise_s11",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 155.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.44611121947479854,
+    "vz": 1.620256556560309,
+    "z": 0.6909142181494065,
+    "x": 0.09243404775479869,
+    "Ly": 1.1754319291213822,
+    "pitch": 0.6084532195949854,
+    "wy": -2.6112908946907774
+   },
+   "heel_margin": -0.04067053197835904
+  },
+  {
+   "name": "P2_param_noise_s12",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 130.67588192005482,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "feet_past_edge",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.49604971358541494,
+    "vz": 1.6138948119472987,
+    "z": 0.6925709641556003,
+    "x": 0.09651089344979524,
+    "Ly": 1.1491486704981135,
+    "pitch": 0.607243026460163,
+    "wy": -3.8067820152153624
+   },
+   "heel_margin": -0.02385237351664063
+  },
+  {
+   "name": "P2_param_noise_s12",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 128.76466558601024,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.49130207178633506,
+    "vz": 1.6072929821106676,
+    "z": 0.6910202127578998,
+    "x": 0.09605392531313818,
+    "Ly": 1.2301152491497094,
+    "pitch": 0.5998979230504925,
+    "wy": -2.493704764245577
+   },
+   "heel_margin": 0.018968968651771195
+  },
+  {
+   "name": "P3_start_noise_2mrad_box+1cm",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 124.51739759109986,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4712596297475477,
+    "vz": 1.6152698256654958,
+    "z": 0.6969827197603412,
+    "x": 0.0889735091238816,
+    "Ly": 0.8610081631479853,
+    "pitch": 0.5685508981752715,
+    "wy": -5.0361714775917
+   },
+   "heel_margin": 0.14186521083425682
+  },
+  {
+   "name": "P3_start_noise_2mrad_box+1cm",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 152.397149964146,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.45964604306296125,
+    "vz": 1.6531907229639327,
+    "z": 0.6873828898025145,
+    "x": 0.08576148240703015,
+    "Ly": 1.116777828658828,
+    "pitch": 0.5758741548834817,
+    "wy": 0.02970021877229012
+   },
+   "heel_margin": -0.07022308743404657
+  },
+  {
+   "name": "P4_mu0.8_box-1cm",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 159.98493714412118,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.15892295522077413,
+    "vz": 1.6202733300522334,
+    "z": 0.6844766287823394,
+    "x": 0.06075602021654301,
+    "Ly": 1.4323636094841274,
+    "pitch": 0.7096168701275898,
+    "wy": -1.2320590914860883
+   },
+   "heel_margin": -0.1976490181324962
+  },
+  {
+   "name": "P4_mu0.8_box-1cm",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 160.3061375753316,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.14780085330017978,
+    "vz": 1.5710329169300001,
+    "z": 0.689373796262654,
+    "x": 0.06121194344539338,
+    "Ly": 1.6474853295218077,
+    "pitch": 0.7091215669945643,
+    "wy": -3.5956030584353194
+   },
+   "heel_margin": -0.1989626557474094
+  },
+  {
+   "name": "Q1_param_noise_s41",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 140.60023791480617,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4998534125771932,
+    "vz": 1.5797024370481116,
+    "z": 0.6962264562520198,
+    "x": 0.09390991203966725,
+    "Ly": 0.5437629019978714,
+    "pitch": 0.5946822899196935,
+    "wy": -4.98882772048327
+   },
+   "heel_margin": -0.13691828571036535
+  },
+  {
+   "name": "Q1_param_noise_s41",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 124.79181360505537,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4992307047593777,
+    "vz": 1.5915682140582983,
+    "z": 0.6936284731824635,
+    "x": 0.09304785080715672,
+    "Ly": 0.5958681820213256,
+    "pitch": 0.5910506625769717,
+    "wy": -4.136784192391906
+   },
+   "heel_margin": 0.12109888034630475
+  },
+  {
+   "name": "Q2_param_noise_s42",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 149.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4688063576020658,
+    "vz": 1.655928894074025,
+    "z": 0.6871860515110594,
+    "x": 0.0897616194228743,
+    "Ly": 1.1101255956204568,
+    "pitch": 0.5935260655602009,
+    "wy": -0.7820909212253375
+   },
+   "heel_margin": 0.05688162114940978
+  },
+  {
+   "name": "Q2_param_noise_s42",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 124.93356787022304,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.46911563200681905,
+    "vz": 1.6116502588658888,
+    "z": 0.6922260377480512,
+    "x": 0.09151065644551733,
+    "Ly": 1.1716441763109966,
+    "pitch": 0.5785662904503162,
+    "wy": -3.0967478179511225
+   },
+   "heel_margin": 0.15015173685840869
+  },
+  {
+   "name": "Q3_start2mrad_s43_box-1cm",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 158.68017861792626,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.20923543961151972,
+    "vz": 1.5875238688976412,
+    "z": 0.6913696728691179,
+    "x": 0.06457433571039953,
+    "Ly": 1.2142395435715203,
+    "pitch": 0.6878450905303752,
+    "wy": -4.883066090714131
+   },
+   "heel_margin": -0.15668537246351724
+  },
+  {
+   "name": "Q3_start2mrad_s43_box-1cm",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 159.76738202253756,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support",
+    "limits"
+   ],
+   "takeoff": {
+    "vx": 0.22714685252061667,
+    "vz": 1.608535352881312,
+    "z": 0.6850626662932764,
+    "x": 0.06535034407780231,
+    "Ly": 1.3619643678525437,
+    "pitch": 0.6740334967764661,
+    "wy": -0.04212210248703946
+   },
+   "heel_margin": -0.17313677279375614
+  },
+  {
+   "name": "Q4_mu0.7",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 155.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4646013591900764,
+    "vz": 1.662931339549089,
+    "z": 0.6894340050642868,
+    "x": 0.09356949806949207,
+    "Ly": 1.417562186301779,
+    "pitch": 0.5845075838048001,
+    "wy": -2.066686770777414
+   },
+   "heel_margin": -0.07646724277345127
+  },
+  {
+   "name": "Q4_mu0.7",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 137.1242365062831,
+   "valid": false,
+   "failed": [
+    "no_nonfoot_box",
+    "not_fell",
+    "held",
+    "feet_past_edge",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.4586083617048872,
+    "vz": 1.635722330630566,
+    "z": 0.6902546220925689,
+    "x": 0.09415909840718824,
+    "Ly": 1.6645831391677266,
+    "pitch": 0.5691806116892059,
+    "wy": -1.7547260580195796
+   },
+   "heel_margin": -0.05414197449271077
+  },
+  {
+   "name": "Q5_box+1.5cm",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 124.44391835691768,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.5050242509312334,
+    "vz": 1.6310292998330262,
+    "z": 0.6939615157982154,
+    "x": 0.09539620170978248,
+    "Ly": 0.7523365511066424,
+    "pitch": 0.5770129826872421,
+    "wy": -4.380864141271862
+   },
+   "heel_margin": 0.14923984741613422
+  },
+  {
+   "name": "Q5_box+1.5cm",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 125.21549325022059,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "upright",
+    "standing",
+    "no_hop",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48700666669834625,
+    "vz": 1.6076001313895245,
+    "z": 0.6943205091727772,
+    "x": 0.0950986897317551,
+    "Ly": 1.0662815356055748,
+    "pitch": 0.5720807805422558,
+    "wy": -4.163608614916224
+   },
+   "heel_margin": 0.15608043308813513
+  },
+  {
+   "name": "Q6_lag125",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 145.29067308691367,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.48786825864491523,
+    "vz": 1.609637116963013,
+    "z": 0.6904481727211818,
+    "x": 0.09188892706576814,
+    "Ly": 0.6838006035641881,
+    "pitch": 0.5748775205039969,
+    "wy": -3.7969622294970167
+   },
+   "heel_margin": -0.1837234428753813
+  },
+  {
+   "name": "Q6_lag125",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 145.04594761819803,
+   "valid": false,
+   "failed": [
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.47549981359537596,
+    "vz": 1.611997526555854,
+    "z": 0.6888023364256775,
+    "x": 0.09111195882915929,
+    "Ly": 0.9722495898506895,
+    "pitch": 0.5715611620827538,
+    "wy": -1.8924454568447686
+   },
+   "heel_margin": -0.18149623436216566
+  },
+  {
+   "name": "Q7_mu0.9_box+0.5cm_start1.5mrad_s44",
+   "dt": 0.001,
+   "seed": 2,
+   "score": 149.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.46755555986948677,
+    "vz": 1.6437619352136954,
+    "z": 0.6911092434750167,
+    "x": 0.09034194406738305,
+    "Ly": 1.0877985031740995,
+    "pitch": 0.5802093008087509,
+    "wy": -2.9688397708375938
+   },
+   "heel_margin": 0.07896060004876823
+  },
+  {
+   "name": "Q7_mu0.9_box+0.5cm_start1.5mrad_s44",
+   "dt": 0.0005,
+   "seed": 2,
+   "score": 150.25,
+   "valid": false,
+   "failed": [
+    "touched_box",
+    "not_fell",
+    "held",
+    "both_feet_on_top",
+    "feet_past_edge",
+    "com_over_box",
+    "upright",
+    "standing",
+    "settled",
+    "support"
+   ],
+   "takeoff": {
+    "vx": 0.44947992345338006,
+    "vz": 1.6345052263957542,
+    "z": 0.6888618486845918,
+    "x": 0.08885458417782094,
+    "Ly": 1.4350724100432921,
+    "pitch": 0.5709576449248777,
+    "wy": -0.8531886646741516
+   },
+   "heel_margin": -0.09893468795246235
+  }
+ ],
+ "secs": 128.39388751983643
+}

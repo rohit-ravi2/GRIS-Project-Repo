@@ -1,0 +1,1 @@
+const o=()=>{window.matchMedia("(prefers-reduced-motion: reduce)").matches&&document.querySelectorAll(".hero-video").forEach(e=>{e.pause(),e.removeAttribute("autoplay")})};o();document.addEventListener("astro:page-load",o);

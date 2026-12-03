@@ -1,0 +1,48 @@
+\section{Discussion and limitations}\label{sec:limits}
+
+The body specification constrains available work and provides a way to generate starting motions. The energy screen leaves the distribution of work across joints unresolved. Measuring that distribution requires simulating the push-off with the task and support constraints in place.
+
+\subsection{Limitations}
+
+\paragraph{Simulation}
+Every result is from simulation; none was obtained on a robot. Rigid-body contact in simulation is a model with its
+own parameters, and some results depend on them: one running gait exists at one contact time constant and not at the
+default (Section~\ref{sec:run}). Impact force magnitudes at takeoff and landing are not reported as properties of a jump. The
+two-timestep gate removes some discretisation artefacts and cannot detect an error common to both steps.
+
+\paragraph{Actuator model}
+The actuator is a linear torque--speed envelope with a first-order lag and a declared brake above rated speed. It
+has no thermal model, torque-rate limit, gearbox friction, backlash or series elasticity, and no distinction between
+continuous and peak ratings. The jump results of Section~\ref{sec:chains} were obtained under the original envelope
+and a 40\,ms lag; they support comparisons between conditions on that plant, and their absolute speeds have not been
+re-measured under the corrected envelope. Ratings themselves differ between sources
+(Section~\ref{sec:ratings}), and a method that constructs movement from the specification inherits its errors. Links,
+stops and transmissions have no ratings, so ``within the modelled limits'' is the strongest statement a result here
+supports.
+
+\paragraph{Search}
+The constructor is a sampling optimizer over an open-loop torque parameterisation. A value it finds is a lower
+bound on what the modelled body can do, and a movement it does not find has not been shown to be impossible.
+Differences between bodies can reflect how easy each is to optimise as well as its mechanics
+(Section~\ref{sec:mech}). Several comparisons rest on two to four seeds. No comparison with model-based trajectory
+optimisation or whole-body predictive control is part of this report, so the paper characterises how the constructed
+movements are organised and does not rank the constructor against those methods.
+
+\paragraph{Prediction}
+The analytic quantities bound and seed a movement; they do not predict its organisation or its magnitude. The
+screen-passing depth has no resolution in the operating range, one quantitative model of capacity scaling was not
+confirmed, and specification-level predictors for load and speed identified the binding joint more reliably than the
+magnitude (the supplementary engineering demonstrations). The sampled frontier is a lower estimate of the global energy ceiling and is not
+used to declare a movement impossible.
+
+\paragraph{Scope}
+The main experiments are on G1, with H1 for several: two humanoid models from one manufacturer, both flat-footed. The
+tasks are one jump, one throw definition, kicks and strikes, and a running ladder. The planar-human comparison
+reproduces jump height only with invented or rescaled strengths (Section~\ref{sec:gatea}), so the method has not
+been validated against a measured movement of a physical body. Movements that must end in a stable state (landing,
+recovery of balance, controlled descent) rely on hand-written feedback and are at an earlier stage
+(the supplementary engineering demonstrations).
+
+\section{Conclusion}\label{sec:conclusion}
+
+A body specification supplies actuator and contact constraints for constructing movement, and it gives a basis for choosing starting motions. Varying task demand and rated torque in simulation shows how the resulting strategies respond to those constraints. The findings apply to the modelled plants and search procedures described here.
