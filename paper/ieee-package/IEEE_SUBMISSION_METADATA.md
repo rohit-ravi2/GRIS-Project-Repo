@@ -1,6 +1,6 @@
 # IEEE submission metadata
 
-Prepared locally as revision rev14. The article is 24 pages; its separate supplement is 4 pages. Both are letter size. The article uses `\documentclass[journal,onecolumn]{IEEEtran}`.
+Revision rev14. The article is 24 pages; its separate supplement is 4 pages. Both are letter size. The article uses `\documentclass[journal,onecolumn]{IEEEtran}`.
 
 | File | SHA-256 |
 |---|---|
@@ -24,7 +24,7 @@ We ask how much of a movement is determined by the body that makes it, treating 
 
 **Repository** https://github.com/rohit-ravi2/GRIS-Project-Repo
 
-The consolidated repository is a local candidate and has not been pushed. The specific IEEE journal has not been selected. Check its page limits, reference rules, anonymity requirements, and AI-assistance policy before submission.
+The public repository is https://github.com/rohit-ravi2/GRIS-Project-Repo. The specific IEEE journal has not been selected. Check its page limits, reference rules, anonymity requirements, and AI-assistance policy before submission.
 
 
 **Local source revisions**

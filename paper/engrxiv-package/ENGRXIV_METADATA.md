@@ -1,6 +1,6 @@
 # engrXiv preprint metadata
 
-Prepared locally as revision rev14. This package has not been submitted.
+Revision rev14. This package has not been submitted.
 
 **Title** Constructing Robot Movement from the Body Specification
 
@@ -20,7 +20,7 @@ We ask how much of a movement is determined by the body that makes it, treating 
 
 **Source archive** `latex-source.zip` (for local provenance/rebuild; do not assume it is required by the server's current submission form)
 
-**Repository** https://github.com/rohit-ravi2/GRIS-Project-Repo — local candidate; push not performed.
+**Repository** https://github.com/rohit-ravi2/GRIS-Project-Repo — public consolidated source and reproduction repository.
 
 **License** Not selected by the author. Confirm the current engrXiv license choices and terms before submitting. This unresolved choice means the package is not ready to publish.
 

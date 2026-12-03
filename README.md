@@ -46,4 +46,4 @@ The code and paper components have separate licensing status. The `movement-law/
 
 ## Citation and contact
 
-Use the title and author printed in the manuscript when citing it. The current publication plan is an engrXiv preprint followed by an IEEE journal submission. Neither has been submitted. The specific IEEE journal, preprint license, research-code license, and repository destination remain author decisions.
+Use the title and author printed in the manuscript when citing it. The current publication plan is an engrXiv preprint followed by an IEEE journal submission. Neither has been submitted. The specific IEEE journal, preprint license, and research-code license remain author decisions. The public consolidated repository is https://github.com/rohit-ravi2/GRIS-Project-Repo.
